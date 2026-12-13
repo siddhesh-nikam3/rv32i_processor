@@ -1,6 +1,5 @@
 Done:
-Fetch, ALU, Register File
+Pipelined Processor
 
 Next:
-Fetch Pipeline Register
-Decode Instructions
+Double check testbenches, start branch prediction
